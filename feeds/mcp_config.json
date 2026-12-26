@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "onived-threat-intel": {
+      "url": "https://onived.org/mcp",
+      "transport": "streamable-http",
+      "discovery": "https://onived.org/.well-known/mcp.json",
+      "openapi": "https://onived.org/openapi.json",
+      "llms_txt": "https://onived.org/llms.txt",
+      "tools": [
+        "lookup_cve",
+        "search_cves",
+        "get_threat_radar",
+        "get_exploit_chains",
+        "batch_triage_cves"
+      ]
+    }
+  },
+  "support": "https://buymeacoffee.com/abhishekaryan23",
+  "companion_cli": "https://github.com/abhishekaryan23/onived-triage",
+  "feeds_repository": "https://github.com/abhishekaryan23/onived-threat-feeds"
+}
