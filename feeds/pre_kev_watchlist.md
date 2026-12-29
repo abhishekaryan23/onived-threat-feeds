@@ -1,4 +1,4 @@
-# Onived Pre-KEV Watchlist (2026-12-28)
+# Onived Pre-KEV Watchlist (2026-12-29)
 
 Live view: https://onived.org/radar/ · JSON feed: [`pre_kev_watchlist.json`](pre_kev_watchlist.json)
 
@@ -11,16 +11,16 @@ Live view: https://onived.org/radar/ · JSON feed: [`pre_kev_watchlist.json`](pr
 | `CVE-2026-154160` | 10.0 | 50 | 2.0% | ELEVATED | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-154160/) · [MD](https://onived.org/cve/cve-2026-154160.md) |
 | `CVE-2026-126124` | 10.0 | 48 | 5.2% | ELEVATED | EPSS Velocity Rising, Elevated EPSS Signal | [HTML](https://onived.org/cve/cve-2026-126124/) · [MD](https://onived.org/cve/cve-2026-126124.md) |
 | `CVE-2026-145771` | 10.0 | 48 | 2.6% | ELEVATED | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-145771/) · [MD](https://onived.org/cve/cve-2026-145771.md) |
-| `CVE-2026-159194` | 9.9 | 48 | 0.9% | ELEVATED | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-159194/) · [MD](https://onived.org/cve/cve-2026-159194.md) |
+| `CVE-2026-159194` | 9.9 | 48 | 1.2% | ELEVATED | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-159194/) · [MD](https://onived.org/cve/cve-2026-159194.md) |
 | `CVE-2026-140577` | 7.3 | 48 | 0.0% | ELEVATED | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-140577/) · [MD](https://onived.org/cve/cve-2026-140577.md) |
 | `CVE-2026-155989` | 10.0 | 42 | 3.5% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-155989/) · [MD](https://onived.org/cve/cve-2026-155989.md) |
 | `CVE-2026-145770` | 10.0 | 42 | 3.1% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-145770/) · [MD](https://onived.org/cve/cve-2026-145770.md) |
 | `CVE-2026-155981` | 10.0 | 42 | 2.9% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-155981/) · [MD](https://onived.org/cve/cve-2026-155981.md) |
 | `CVE-2026-151302` | 10.0 | 42 | 2.8% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-151302/) · [MD](https://onived.org/cve/cve-2026-151302.md) |
+| `CVE-2026-160325` | 9.9 | 42 | 1.8% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-160325/) · [MD](https://onived.org/cve/cve-2026-160325.md) |
 | `CVE-2026-153406` | 10.0 | 42 | 1.3% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-153406/) · [MD](https://onived.org/cve/cve-2026-153406.md) |
 | `CVE-2026-156587` | 10.0 | 42 | 0.8% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-156587/) · [MD](https://onived.org/cve/cve-2026-156587.md) |
 | `CVE-2026-156191` | 10.0 | 42 | 0.7% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-156191/) · [MD](https://onived.org/cve/cve-2026-156191.md) |
-| `CVE-2026-160325` | 9.9 | 42 | 0.0% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-160325/) · [MD](https://onived.org/cve/cve-2026-160325.md) |
 | `CVE-2026-128050` | 9.8 | 42 | 0.0% | WATCH | Public PoC Available, High-Momentum Weaponized PoC | [HTML](https://onived.org/cve/cve-2026-128050/) · [MD](https://onived.org/cve/cve-2026-128050.md) |
 | `CVE-2026-80325` | 9.9 | 39 | 37.1% | WATCH | EPSS Velocity Rising, High EPSS Probability | [HTML](https://onived.org/cve/cve-2026-80325/) · [MD](https://onived.org/cve/cve-2026-80325.md) |
 | `CVE-2026-142608` | 0.0 | 36 | 0.7% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-142608/) · [MD](https://onived.org/cve/cve-2026-142608.md) |
@@ -29,7 +29,7 @@ Live view: https://onived.org/radar/ · JSON feed: [`pre_kev_watchlist.json`](pr
 | `CVE-2026-139862` | 7.3 | 36 | 0.4% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-139862/) · [MD](https://onived.org/cve/cve-2026-139862.md) |
 | `CVE-2026-142471` | 7.3 | 36 | 0.4% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-142471/) · [MD](https://onived.org/cve/cve-2026-142471.md) |
 | `CVE-2026-139983` | 7.3 | 36 | 0.3% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-139983/) · [MD](https://onived.org/cve/cve-2026-139983.md) |
-| `CVE-2026-138427` | 7.3 | 36 | 0.0% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-138427/) · [MD](https://onived.org/cve/cve-2026-138427.md) |
+| `CVE-2026-145722` | 10.0 | 36 | 0.0% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-145722/) · [MD](https://onived.org/cve/cve-2026-145722.md) |
 | `CVE-2026-121827` | 9.8 | 34 | 13.0% | WATCH | EPSS Velocity Rising, Elevated EPSS Signal | [HTML](https://onived.org/cve/cve-2026-121827/) · [MD](https://onived.org/cve/cve-2026-121827.md) |
 | `CVE-2026-160415` | 9.8 | 34 | 5.5% | WATCH | Elevated EPSS Signal, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-160415/) · [MD](https://onived.org/cve/cve-2026-160415.md) |
 | `CVE-2026-129715` | 9.5 | 34 | 0.9% | WATCH | Unauthenticated Remote Network Vector, Enterprise Perimeter… | [HTML](https://onived.org/cve/cve-2026-129715/) · [MD](https://onived.org/cve/cve-2026-129715.md) |
@@ -39,6 +39,6 @@ Live view: https://onived.org/radar/ · JSON feed: [`pre_kev_watchlist.json`](pr
 | `CVE-2026-149307` | 10.0 | 32 | 4.6% | WATCH | EPSS Velocity Rising, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-149307/) · [MD](https://onived.org/cve/cve-2026-149307.md) |
 | `CVE-2026-155121` | 10.0 | 28 | 7.0% | WATCH | Elevated EPSS Signal, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-155121/) · [MD](https://onived.org/cve/cve-2026-155121.md) |
 | `CVE-2026-155181` | 9.9 | 28 | 2.3% | WATCH | Public PoC Available, Multi-Stage Exploit Chain Member | [HTML](https://onived.org/cve/cve-2026-155181/) · [MD](https://onived.org/cve/cve-2026-155181.md) |
-| `CVE-2026-102738` | 10.0 | 28 | 1.2% | WATCH | Unauthenticated Remote Network Vector, Enterprise Perimeter… | [HTML](https://onived.org/cve/cve-2026-102738/) · [MD](https://onived.org/cve/cve-2026-102738.md) |
+| `CVE-2026-160651` | 10.0 | 28 | 1.3% | WATCH | Unauthenticated Remote Network Vector, Enterprise Perimeter… | [HTML](https://onived.org/cve/cve-2026-160651/) · [MD](https://onived.org/cve/cve-2026-160651.md) |
 
 Support independent security research: https://buymeacoffee.com/abhishekaryan23
