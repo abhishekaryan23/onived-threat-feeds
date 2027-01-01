@@ -2,7 +2,7 @@
 
 Daily open threat intelligence snapshots published by **[Onived Threat Intelligence](https://onived.org)** — covering **Pre-KEV early warnings**, **Pre-NVD blind-spot alerts**, **multi-stage exploit chains**, and **Remote MCP configuration** for security engineers and AI agents.
 
-> **Updated:** `2026-12-31` · **Canonical Portal:** https://onived.org · **Live Radar:** https://onived.org/radar/ · **CLI / GitHub Action:** [abhishekaryan23/onived-triage](https://github.com/abhishekaryan23/onived-triage)
+> **Updated:** `2027-01-01` · **Canonical Portal:** https://onived.org · **Live Radar:** https://onived.org/radar/ · **CLI / GitHub Action:** [abhishekaryan23/onived-triage](https://github.com/abhishekaryan23/onived-triage)
 
 ---
 
@@ -10,9 +10,9 @@ Daily open threat intelligence snapshots published by **[Onived Threat Intellige
 
 | Metric | Count | Canonical Feed |
 | --- | ---: | --- |
-| Published CVE Advisories | **13,088** | [https://onived.org/critical/](https://onived.org/critical/) |
+| Published CVE Advisories | **13,110** | [https://onived.org/critical/](https://onived.org/critical/) |
 | Monitored Vulnerabilities | **13,922** | [https://onived.org/radar/](https://onived.org/radar/) |
-| Pre-KEV Elevated Watchlist | **10** | [`feeds/pre_kev_watchlist.json`](feeds/pre_kev_watchlist.json) |
+| Pre-KEV Elevated Watchlist | **9** | [`feeds/pre_kev_watchlist.json`](feeds/pre_kev_watchlist.json) |
 | Early Warning / Pre-NVD Alerts | **21** | [`feeds/early_warnings.json`](feeds/early_warnings.json) |
 | Weaponized PoC Signals | **98** | [https://onived.org/radar/](https://onived.org/radar/) |
 | Multi-Stage Exploit Chains | **250** | [`feeds/exploit_chains_top50.json`](feeds/exploit_chains_top50.json) |
@@ -25,10 +25,9 @@ Vulnerabilities exhibiting high exploitation signals (Nuclei templates, public P
 
 | CVE | CVSS | Pre-KEV Score | EPSS | Tier | Signals | Advisory |
 | --- | ---: | ---: | ---: | --- | --- | --- |
-| `CVE-2026-102738` | 10.0 | 96 | 3.7% | IMMINENT | Nuclei Scanner Template Live, Public PoC Available | [HTML](https://onived.org/cve/cve-2026-102738/) · [MD](https://onived.org/cve/cve-2026-102738.md) |
-| `CVE-2026-156125` | 9.8 | 90 | 5.8% | IMMINENT | Nuclei Scanner Template Live, Public PoC Available | [HTML](https://onived.org/cve/cve-2026-156125/) · [MD](https://onived.org/cve/cve-2026-156125.md) |
+| `CVE-2026-102738` | 10.0 | 68 | 3.7% | ELEVATED | Public PoC Available, High-Momentum Weaponized PoC | [HTML](https://onived.org/cve/cve-2026-102738/) · [MD](https://onived.org/cve/cve-2026-102738.md) |
+| `CVE-2026-156125` | 9.8 | 62 | 5.8% | ELEVATED | Public PoC Available, High-Momentum Weaponized PoC | [HTML](https://onived.org/cve/cve-2026-156125/) · [MD](https://onived.org/cve/cve-2026-156125.md) |
 | `CVE-2026-149308` | 10.0 | 54 | 3.5% | ELEVATED | Public PoC Available, EPSS Velocity Rising | [HTML](https://onived.org/cve/cve-2026-149308/) · [MD](https://onived.org/cve/cve-2026-149308.md) |
-| `CVE-2026-137189` | 9.3 | 54 | 0.0% | ELEVATED | Public PoC Available, High-Momentum Weaponized PoC | [HTML](https://onived.org/cve/cve-2026-137189/) · [MD](https://onived.org/cve/cve-2026-137189.md) |
 | `CVE-2026-155980` | 10.0 | 50 | 13.0% | ELEVATED | EPSS 24h Surge (+10.4%), Elevated EPSS Signal | [HTML](https://onived.org/cve/cve-2026-155980/) · [MD](https://onived.org/cve/cve-2026-155980.md) |
 | `CVE-2026-154160` | 10.0 | 50 | 2.0% | ELEVATED | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-154160/) · [MD](https://onived.org/cve/cve-2026-154160.md) |
 | `CVE-2026-126124` | 10.0 | 48 | 5.2% | ELEVATED | EPSS Velocity Rising, Elevated EPSS Signal | [HTML](https://onived.org/cve/cve-2026-126124/) · [MD](https://onived.org/cve/cve-2026-126124.md) |
@@ -40,6 +39,7 @@ Vulnerabilities exhibiting high exploitation signals (Nuclei templates, public P
 | `CVE-2026-155981` | 10.0 | 42 | 2.9% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-155981/) · [MD](https://onived.org/cve/cve-2026-155981.md) |
 | `CVE-2026-151302` | 10.0 | 42 | 2.8% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-151302/) · [MD](https://onived.org/cve/cve-2026-151302.md) |
 | `CVE-2026-160325` | 9.9 | 42 | 1.8% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-160325/) · [MD](https://onived.org/cve/cve-2026-160325.md) |
+| `CVE-2026-153406` | 10.0 | 42 | 1.3% | WATCH | Public PoC Available, Unauthenticated Remote Network Vector | [HTML](https://onived.org/cve/cve-2026-153406/) · [MD](https://onived.org/cve/cve-2026-153406.md) |
 
 Full machine-readable feed: [`feeds/pre_kev_watchlist.json`](feeds/pre_kev_watchlist.json) · [`feeds/pre_kev_watchlist.md`](feeds/pre_kev_watchlist.md)
 
@@ -51,18 +51,18 @@ High-feasibility attack paths linking initial perimeter compromise to internal t
 
 | Chain | Initial → Target | Risk | Score | Cutoff Remediation | Vendor Family |
 | --- | --- | --- | ---: | --- | --- |
-| `CHAIN-2026-162826-2026-155261` | `CVE-2026-162826` → `CVE-2026-155261` | HIGH | 0.73 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-162129` | `CVE-2026-162826` → `CVE-2026-162129` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-162124` | `CVE-2026-162826` → `CVE-2026-162124` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-162122` | `CVE-2026-162826` → `CVE-2026-162122` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-162121` | `CVE-2026-162826` → `CVE-2026-162121` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-161581` | `CVE-2026-162826` → `CVE-2026-161581` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-161538` | `CVE-2026-162826` → `CVE-2026-161538` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-161531` | `CVE-2026-162826` → `CVE-2026-161531` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-160603` | `CVE-2026-162826` → `CVE-2026-160603` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-160487` | `CVE-2026-162826` → `CVE-2026-160487` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-160651` | `CVE-2026-162826` → `CVE-2026-160651` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
-| `CHAIN-2026-162826-2026-160317` | `CVE-2026-162826` → `CVE-2026-160317` | HIGH | 0.61 | [`CVE-2026-162826`](https://onived.org/cve/cve-2026-162826/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-162635` | `CVE-2026-163733` → `CVE-2026-162635` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-162129` | `CVE-2026-163733` → `CVE-2026-162129` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-162124` | `CVE-2026-163733` → `CVE-2026-162124` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-162122` | `CVE-2026-163733` → `CVE-2026-162122` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-162121` | `CVE-2026-163733` → `CVE-2026-162121` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-161581` | `CVE-2026-163733` → `CVE-2026-161581` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-161538` | `CVE-2026-163733` → `CVE-2026-161538` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-161531` | `CVE-2026-163733` → `CVE-2026-161531` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-160603` | `CVE-2026-163733` → `CVE-2026-160603` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-160487` | `CVE-2026-163733` → `CVE-2026-160487` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-160651` | `CVE-2026-163733` → `CVE-2026-160651` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
+| `CHAIN-2026-163733-2026-160317` | `CVE-2026-163733` → `CVE-2026-160317` | HIGH | 0.61 | [`CVE-2026-163733`](https://onived.org/cve/cve-2026-163733/) | Enterprise Infrastructure |
 
 Full top-50 feed: [`feeds/exploit_chains_top50.json`](feeds/exploit_chains_top50.json) · [`feeds/exploit_chains_top50.md`](feeds/exploit_chains_top50.md)
 
