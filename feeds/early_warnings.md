@@ -1,4 +1,4 @@
-# Onived Early Warning & Pre-NVD Alerts (2027-01-01)
+# Onived Early Warning & Pre-NVD Alerts (2027-01-02)
 
 Live view: https://onived.org/radar/ · JSON feed: [`early_warnings.json`](early_warnings.json)
 
